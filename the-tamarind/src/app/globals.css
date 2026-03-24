@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffaf2;
+  --foreground: #1b1b16;
+  --card: #ffffff;
+  --muted: #5b5b50;
+
+  --brand-orange: #ff7a18;
+  --brand-yellow: #ffd166;
+  --brand-green: #2a9d50;
+  --ring: rgba(255, 122, 24, 0.35);
+}
+
+@theme inline {
+  --color-surface: var(--background);
+  --color-ink: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-brandOrange: var(--brand-orange);
+  --color-brandYellow: var(--brand-yellow);
+  --color-brandGreen: var(--brand-green);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-poppins);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b0d0a;
+    --foreground: #f2f2ea;
+    --card: #111510;
+    --muted: #b8b8a9;
+    --ring: rgba(255, 209, 102, 0.28);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
